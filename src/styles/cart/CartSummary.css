@@ -1,0 +1,25 @@
+.cart-summary {
+    background: #f9f9fb;
+    border-radius: 20px;
+    padding: 1.5rem;
+    border: 2px solid #eaeef2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.total-label {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.total-amount {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #f97316;
+}
+
+.total-amount small {
+    font-size: 1rem;
+    color: #6b6b6b;
+}

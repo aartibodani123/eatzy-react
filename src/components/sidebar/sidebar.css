@@ -1,0 +1,42 @@
+/* FIXED SIDEBAR */
+.sidebar.fixed {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 260px;
+  height: 100vh;
+  background: white;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+  padding-top: 10px;
+}
+
+/* REMOVE THIS (important) */
+/* left: -280px */
+/* .sidebar.open */
+
+/* Links */
+.sidebar a {
+  display: flex;
+  align-items: center;
+  padding: 14px 20px;
+  margin: 4px 12px;
+  text-decoration: none;
+  color: #2e2e2e;
+  border-radius: 40px;
+}
+
+/* Icons */
+.sidebar i {
+  margin-right: 10px;
+  color: #f97316;
+}
+
+/* Content shift (VERY IMPORTANT) */
+.main-content {
+  margin-left: 260px;
+  padding: 20px;
+}
+.title img {
+  width: 120px;  
+  height: auto;   
+}

@@ -1,0 +1,45 @@
+.cart-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+    margin-top: 1.5rem;
+}
+
+.btn {
+    padding: 1rem 2rem;
+    border-radius: 40px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    display: flex;
+    gap: 0.8rem;
+    align-items: center;
+    transition: 0.2s;
+}
+
+.btn-primary {
+    background: #f97316;
+    color: white;
+    box-shadow: 0 10px 20px -8px rgba(249,115,22,0.4);
+}
+
+.btn-primary:hover {
+    background: #e85d0e;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: #f9f9fb;
+    border: 1.5px solid #eaeef2;
+}
+
+.btn-secondary:hover {
+    border-color: #f97316;
+    background: #fff6ed;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #f97316;
+    color: #f97316;
+}

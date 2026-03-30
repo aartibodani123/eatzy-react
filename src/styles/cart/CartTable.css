@@ -1,0 +1,38 @@
+.table-wrapper {
+    overflow-x: auto;
+    border-radius: 20px;
+    border: 2px solid #eaeef2;
+    background: white;
+    margin-bottom: 2rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead tr {
+    background: #f9f9fb;
+    border-bottom: 2px solid #f97316;
+}
+
+thead th {
+    padding: 1.2rem 1rem;
+    text-align: left;
+    font-weight: 700;
+    color: #1e1e1e;
+}
+
+tbody tr {
+    border-bottom: 1px solid #f0e4d5;
+    transition: 0.2s;
+}
+
+tbody tr:hover {
+    background: #fff6ed;
+}
+
+tbody td {
+    padding: 1.2rem 1rem;
+    vertical-align: middle;
+}

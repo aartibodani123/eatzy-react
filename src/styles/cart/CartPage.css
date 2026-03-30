@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.cart-page {
+    min-height: 100vh;
+    background: linear-gradient(145deg, #fefaf5 0%, #fff6ed 100%);
+    padding: 2rem;
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+.content {
+    padding: 2rem 2rem 2rem 5rem;
+    transition: margin-left 0.3s ease;
+}
+
+.cart-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 2.5rem;
+    box-shadow: 0 30px 60px -10px rgba(0,0,0,0.15);
+}
+.message-area {
+    margin-top: 1rem;
+    padding: 1rem;
+    border-radius: 40px;
+}
+
+.message-area.success {
+    background: #e6f7e6;
+    color: #2e7d32;
+}
+
+.message-area.error {
+    background: #fff1f0;
+    color: #b34033;
+}
+
+.empty-cart {
+    text-align: center;
+    padding: 4rem;
+    border: 2px dashed #eaeef2;
+    border-radius: 30px;
+}
+
+.empty-cart i {
+    font-size: 4rem;
+    color: #f97316;
+}
